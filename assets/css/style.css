@@ -1,0 +1,350 @@
+/* 
+   Wood Working School Platform - Global Styles
+   Mobile-first, Beginner Friendly
+   Theme Colors:
+   - Primary: #8b5a2b (Wood Brown) - Used for primary actions, highlights
+   - Secondary: #2f4f4f (Dark Slate Gray) - Used for text, secondary elements
+   - Tertiary: #f5deb3 (Wheat/Beige) - Used for backgrounds, subtle accents
+*/
+
+:root {
+  /* Color Palette */
+  --primary-color: #8b5a2b;
+  --secondary-color: #2f4f4f;
+  --tertiary-color: #f5deb3;
+  --bg-color: #ffffff;
+  --text-color: #333333;
+
+  /* Bootstrap Overrides / Extensions */
+  --bs-primary: var(--primary-color);
+  --bs-primary-rgb: 139, 90, 43;
+  --bs-secondary: var(--secondary-color);
+  --bs-secondary-rgb: 47, 79, 79;
+}
+
+[data-bs-theme="dark"] {
+  --bg-color: #212529;
+  --text-color: #f8f9fa;
+  --tertiary-color: #3e2723;
+  --secondary-color: #d1d5db;
+  /* Lighter secondary text for dark mode */
+}
+
+/* Base resets and typography */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex-grow: 1;
+}
+
+/* Custom Buttons - consistent everywhere */
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #6b431f;
+  /* Darker brown */
+  border-color: #6b431f;
+  color: #fff;
+}
+
+.btn-secondary {
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+  color: #fff;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+  background-color: #1a2c2c;
+  border-color: #1a2c2c;
+  color: #fff;
+}
+
+.btn-outline-primary {
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+/* Navbar */
+.custom-navbar {
+  background-color: var(--bg-color);
+  border-bottom: 2px solid var(--tertiary-color);
+  padding: 1rem;
+}
+
+.custom-navbar .navbar-brand {
+  color: var(--primary-color);
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.custom-navbar .nav-link {
+  color: var(--text-color);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.custom-navbar .nav-link:hover {
+  color: var(--primary-color);
+}
+
+/* Offcanvas Navigation (Mobile/Tablet) */
+.offcanvas {
+  background-color: var(--bg-color);
+}
+
+.custom-offcanvas-header {
+  background-color: var(--tertiary-color);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+[data-bs-theme="dark"] .custom-offcanvas-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 991.98px) {
+  .offcanvas-body .nav-link {
+    padding: 0.75rem 0;
+    /* Larger tap targets */
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    font-size: 1.1rem;
+  }
+
+  [data-bs-theme="dark"] .offcanvas-body .nav-link {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+}
+
+
+/* Footer */
+.custom-footer {
+  background-color: var(--tertiary-color);
+  color: var(--secondary-color);
+  padding: 3rem 0 1rem 0;
+  margin-top: auto;
+}
+
+[data-bs-theme="dark"] .custom-footer {
+  color: var(--text-color);
+}
+
+.custom-footer a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+[data-bs-theme="dark"] .custom-footer a {
+  color: #adb5bd;
+}
+
+.custom-footer a:hover {
+  color: var(--primary-color);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  padding-top: 1rem;
+  margin-top: 2rem;
+}
+
+[data-bs-theme="dark"] .footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Hero Section */
+.hero-section {
+  background-color: var(--tertiary-color);
+  padding: 4rem 1rem;
+  /* mobile first spacing */
+  text-align: center;
+  border-bottom: 5px solid var(--primary-color);
+}
+
+.hero-title {
+  color: var(--primary-color);
+  font-weight: 800;
+  margin-bottom: 1rem;
+  font-size: 2.5rem;
+  /* mobile first font size */
+}
+
+/* Back to Top Button */
+#backToTopBtn {
+  display: none;
+  /* hidden by default */
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  /* Adjust via inline styles for RTL if needed, RTL uses logical properties */
+  z-index: 99;
+  border: none;
+  outline: none;
+  background-color: var(--primary-color);
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-size: 18px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+/* Make it adapt to RTL explicitly via bootstrap's logical start/end if we want, but inline right/bottom is ok, we can change to inset-inline-end */
+[dir="rtl"] #backToTopBtn {
+  right: auto;
+  left: 20px;
+}
+
+#backToTopBtn:hover {
+  background-color: #6b431f;
+  transform: translateY(-3px);
+}
+
+/* Cards (Services) */
+.service-card {
+  border: 1px solid var(--tertiary-color);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: var(--bg-color);
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  border-color: var(--primary-color);
+}
+
+.service-icon {
+  font-size: 3rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+/* Sidebar Dashboard */
+.sidebar {
+  background-color: var(--tertiary-color);
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.sidebar .nav-link {
+  color: var(--secondary-color);
+  border-radius: 5px;
+  margin-bottom: 0.5rem;
+}
+
+[data-bs-theme="dark"] .sidebar .nav-link {
+  color: var(--text-color);
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+/* Media Queries for Desktop */
+@media (min-width: 768px) {
+  .hero-section {
+    padding: 6rem 2rem;
+    text-align: left;
+  }
+
+  [dir="rtl"] .hero-section {
+    text-align: right;
+  }
+
+  .hero-title {
+    font-size: 4rem;
+  }
+}
+
+/* Auth Forms */
+.auth-wrapper {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 2rem;
+  border: 1px solid var(--tertiary-color);
+  border-radius: 10px;
+  background-color: var(--bg-color);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.social-btn {
+  width: 100%;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid #ddd;
+  background: transparent;
+  color: var(--text-color);
+  padding: 0.5rem;
+  border-radius: 5px;
+  transition: background-color 0.2s;
+}
+
+.social-btn:hover {
+  background-color: var(--tertiary-color);
+}
+
+/* Gallery Hover Effects */
+.group-hover:hover .transition-opacity {
+  opacity: 1 !important;
+}
+
+.transition-opacity {
+  transition: opacity 0.3s ease-in-out;
+}
+
+.bg-gradient-dark {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+}
+
+/* Gallery Responsive Heights */
+.gallery-img-height {
+  height: 350px;
+  /* Desktop default */
+}
+
+/* Tablet */
+@media (max-width: 991.98px) {
+  .gallery-img-height {
+    height: 250px;
+  }
+
+  /* Make gallery hover overlay always visible on touch devices (tablet & below) */
+  .transition-opacity {
+    opacity: 1 !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767.98px) {
+  .gallery-img-height {
+    height: 200px;
+  }
+}

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | WoodCraft</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Header / Navbar -->
+    <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <i class="bi bi-tools fs-3"></i>
+                <span>WoodCraft</span>
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Links & Actions -->
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header bg-light">
+                    <h5 class="offcanvas-title d-flex align-items-center gap-2" id="offcanvasNavbarLabel">
+                        <i class="bi bi-tools text-primary"></i> WoodCraft
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body align-items-center">
+                                                            <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link " href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="home1.html">Home 1</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="services.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="courses.html">Courses</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="facilities.html">Facilities</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="gallery.html">Gallery</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle " href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                More
+                            </a>
+                            <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item " href="events.html">Events & Batches</a></li>
+                                <li><a class="dropdown-item " href="admissions.html">Admissions</a></li>
+                                <li><a class="dropdown-item " href="dashboard.html">Dashboard</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item " href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <!-- Right Actions -->
+                    <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-3 mt-3 mt-lg-0">
+                        <button class="btn btn-link text-secondary p-0 fs-5" id="themeToggleBtn"
+                            aria-label="Toggle Theme">
+                            <i class="bi bi-moon-fill" id="themeIcon"></i>
+                        </button>
+                        <a href="login.html" class="btn btn-primary d-none d-lg-block btn-primary-custom px-4">Login</a>
+                        <a href="signup.html"
+                            class="btn btn-primary d-none d-lg-block btn-primary-custom px-4">Signup</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow-1 d-flex align-items-center py-5" style="background-color: var(--tertiary-color);">
+        <div class="container">
+            <div class="auth-wrapper">
+                <div class="text-center mb-4">
+                    <i class="bi bi-person-circle display-4 text-primary"></i>
+                    <h2 class="fw-bold mt-2" style="color: var(--primary-color);">Welcome Back</h2>
+                    <p class="text-secondary">Login to your WoodCraft account</p>
+                </div>
+
+                <form>
+                    <div class="mb-3">
+                        <label for="email" class="form-label text-secondary">Email address</label>
+                        <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between">
+                            <label for="password" class="form-label text-secondary">Password</label>
+                            <a href="#" class="text-decoration-none small" style="color: var(--primary-color);">Forgot
+                                password?</a>
+                        </div>
+                        <input type="password" class="form-control" id="password" placeholder="••••••••" required>
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="rememberMe">
+                        <label class="form-check-label text-secondary" for="rememberMe">Remember me</label>
+                    </div>
+
+                    <button type="submit"
+                        class="btn btn-primary btn-primary-custom w-100 mb-3 py-2 fw-bold">Login</button>
+
+                    <div class="text-center mb-3">
+                        <span class="text-muted small">Or login with</span>
+                    </div>
+
+                    <div class="d-flex gap-2 mb-3">
+                        <button type="button" class="btn social-btn flex-fill">
+                            <i class="bi bi-google text-danger"></i> Google
+                        </button>
+                        <button type="button" class="btn social-btn flex-fill">
+                            <i class="bi bi-facebook text-primary"></i> Facebook
+                        </button>
+                    </div>
+                </form>
+
+                <div class="text-center mt-4">
+                    <p class="text-secondary mb-0">Don't have an account? <a href="signup.html"
+                            class="fw-bold text-decoration-none" style="color: var(--primary-color);">Sign up</a></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="custom-footer mt-auto py-4">
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <a href="index.html"
+                        class="d-flex align-items-center justify-content-center justify-content-md-start gap-2 text-decoration-none">
+                        <i class="bi bi-tools fs-4" style="color: var(--primary-color);"></i>
+                        <span class="fs-5 fw-bold" style="color: var(--primary-color);">WoodCraft</span>
+                    </a>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">© 2026 WoodCraft School. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom Script -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+<svg width="800" height="300" viewBox="0 0 800 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Grid -->
+  <line x1="50" y1="250" x2="750" y2="250" stroke="#e0e0e0" stroke-width="1" />
+  <line x1="50" y1="200" x2="750" y2="200" stroke="#f5f5f5" stroke-width="1" />
+  <line x1="50" y1="150" x2="750" y2="150" stroke="#f5f5f5" stroke-width="1" />
+  <line x1="50" y1="100" x2="750" y2="100" stroke="#f5f5f5" stroke-width="1" />
+  <line x1="50" y1="50" x2="750" y2="50" stroke="#f5f5f5" stroke-width="1" />
+
+  <!-- Data Line Gradient -->
+  <defs>
+    <linearGradient id="lineGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d4a373" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#d4a373" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Area Fill -->
+  <path d="M50 250 L150 210 L250 230 L350 160 L450 180 L550 100 L650 120 L750 60 L750 250 Z" fill="url(#lineGradient)" />
+
+  <!-- Main Path -->
+  <path d="M50 250 L150 210 L250 230 L350 160 L450 180 L550 100 L650 120 L750 60" 
+        stroke="#d4a373" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Data Points -->
+  <circle cx="50" cy="250" r="6" fill="#fff" stroke="#d4a373" stroke-width="2" />
+  <circle cx="150" cy="210" r="6" fill="#fff" stroke="#d4a373" stroke-width="2" />
+  <circle cx="250" cy="230" r="6" fill="#fff" stroke="#d4a373" stroke-width="2" />
+  <circle cx="350" cy="160" r="6" fill="#fff" stroke="#d4a373" stroke-width="2" />
+  <circle cx="450" cy="180" r="6" fill="#fff" stroke="#d4a373" stroke-width="2" />
+  <circle cx="550" cy="100" r="6" fill="#fff" stroke="#d4a373" stroke-width="2" />
+  <circle cx="650" cy="120" r="6" fill="#fff" stroke="#d4a373" stroke-width="2" />
+  <circle cx="750" cy="60" r="6" fill="#fff" stroke="#d4a373" stroke-width="2" />
+
+  <!-- Labels -->
+  <text x="50" y="275" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Oct</text>
+  <text x="150" y="275" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Nov</text>
+  <text x="250" y="275" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Dec</text>
+  <text x="350" y="275" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Jan</text>
+  <text x="450" y="275" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Feb</text>
+  <text x="550" y="275" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Mar</text>
+  <text x="650" y="275" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Apr</text>
+  <text x="750" y="275" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">May</text>
+</svg>

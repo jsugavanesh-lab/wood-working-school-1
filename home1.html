@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WoodCraft | Wood Working School | Home Alternative</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <i class="bi bi-tools fs-3"></i>
+                <span>WoodCraft</span>
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Links & Actions -->
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header bg-light">
+                    <h5 class="offcanvas-title d-flex align-items-center gap-2" id="offcanvasNavbarLabel">
+                        <i class="bi bi-tools text-primary"></i> WoodCraft
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body align-items-center">
+                    <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link " href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active fw-bold text-primary" aria-current="page" href="home1.html">Home
+                                1</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="services.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="courses.html">Courses</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="facilities.html">Facilities</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="gallery.html">Gallery</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle " href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                More
+                            </a>
+                            <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item " href="events.html">Events & Batches</a></li>
+                                <li><a class="dropdown-item " href="admissions.html">Admissions</a></li>
+                                <li><a class="dropdown-item " href="dashboard.html">Dashboard</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item " href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <!-- Right Actions -->
+                    <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-3 mt-3 mt-lg-0">
+                        <button class="btn btn-link text-secondary p-0 fs-5" id="themeToggleBtn"
+                            aria-label="Toggle Theme">
+                            <i class="bi bi-moon-fill" id="themeIcon"></i>
+                        </button>
+                        <a href="login.html" class="btn btn-primary btn-primary-custom px-4 w-100 w-lg-auto">Login</a>
+                        <a href="signup.html" class="btn btn-primary btn-primary-custom px-4 w-100 w-lg-auto">Signup</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- 1. Hero Section Alternative -->
+        <section
+            class="hero-section text-center text-white d-flex align-items-center justify-content-center position-relative"
+            style="min-height: 80vh; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('assets/img/home1_hero.png') center/cover no-repeat; margin-top: -76px; padding-top: 76px;">
+            <div class="container position-relative z-1" data-aos="zoom-in" data-aos-duration="1000">
+                <span class="badge bg-primary mb-3 fs-5 px-4 py-2 rounded-pill shadow">WoodCraft Academy</span>
+                <h1 class="display-2 fw-bold mb-4">Forge Your Legacy in Wood</h1>
+                <p class="lead fs-4 mx-auto mb-5 text-light" style="max-width: 800px;">Transform your passion into
+                    mastery. Join a supportive community of craftsmen and start creating heirlooms today.</p>
+                <div class="d-flex flex-wrap justify-content-center gap-3">
+                    <a href="services.html"
+                        class="btn btn-primary btn-primary-custom btn-lg px-5 py-3 fs-5 shadow">Discover Courses</a>
+                    <a href="signup.html" class="btn btn-outline-light btn-lg px-5 py-3 fs-5 shadow">Become a Member</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="py-4 position-relative z-2"
+            style="background-color: var(--primary-color); color: #fff; margin-top: -50px; border-radius: 1rem; max-width: 90%; margin-left: auto; margin-right: auto; box-shadow: 0 1rem 3rem rgba(0,0,0,0.15);">
+            <div class="container">
+                <div class="row text-center g-4 align-items-center">
+                    <div class="col-6 col-md-3">
+                        <h2 class="display-4 fw-bold mb-0">2K+</h2>
+                        <p class="mb-0 text-white-50">Active Students</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h2 class="display-4 fw-bold mb-0">50+</h2>
+                        <p class="mb-0 text-white-50">Expert Mentors</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h2 class="display-4 fw-bold mb-0">15+</h2>
+                        <p class="mb-0 text-white-50">Course Tracks</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h2 class="display-4 fw-bold mb-0">100%</h2>
+                        <p class="mb-0 text-white-50">Hands-on Practice</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features / Why Choose Us -->
+        <section class="py-5 my-5">
+            <div class="container pt-4">
+                <div class="text-center mb-5 pb-3" data-aos="fade-up">
+                    <span class="text-primary fw-bold text-uppercase" style="letter-spacing: 2px;">The WoodCraft
+                        Difference</span>
+                    <h2 class="fw-bold mt-2 display-5" style="color: var(--primary-color);">Why Learn With Us?</h2>
+                </div>
+
+                <div class="row align-items-center mb-5 pb-5">
+                    <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                        <img src="assets/img/home1_mentorship.png"
+                            class="img-fluid rounded-4 shadow-lg w-100 object-fit-cover" style="height: 450px;"
+                            alt="1-on-1 Woodworking Mentorship">
+                    </div>
+                    <div class="col-lg-5 offset-lg-1" data-aos="fade-left">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-4 overflow-hidden shadow"
+                            style="width: 70px; height: 70px; border: 3px solid var(--primary-color);">
+                            <img src="assets/img/home1_icon1.jpg" alt="Mentorship" class="w-100 h-100 object-fit-cover">
+                        </div>
+                        <h3 class="fw-bold mb-3 display-6">1-on-1 Master Mentorship</h3>
+                        <p class="text-secondary fs-5 lh-lg">Learn directly from seasoned professionals who have spent
+                            decades perfecting their craft. Our small class sizes ensure you receive personalized
+                            attention, guidance, and feedback on every cut and joint.</p>
+                    </div>
+                </div>
+
+                <div class="row align-items-center flex-lg-row-reverse pb-4">
+                    <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-left">
+                        <img src="assets/img/home1_machinery.png"
+                            class="img-fluid rounded-4 shadow-lg w-100 object-fit-cover" style="height: 450px;"
+                            alt="Premium Woodworking Machinery">
+                    </div>
+                    <div class="col-lg-5 me-auto" data-aos="fade-right">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-4 overflow-hidden shadow"
+                            style="width: 70px; height: 70px; border: 3px solid var(--primary-color);">
+                            <img src="assets/img/home1_icon2.jpg" alt="World-Class Tools"
+                                class="w-100 h-100 object-fit-cover">
+                        </div>
+                        <h3 class="fw-bold mb-3 display-6">World-Class Tools & Facility</h3>
+                        <p class="text-secondary fs-5 lh-lg">Gain unlimited access to a premium selection of both
+                            traditional hand tools and modern industrial machinery. We maintain everything perfectly so
+                            you can focus entirely on your work and safety.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Course Categories -->
+        <section class="py-5 bg-light">
+            <div class="container my-5">
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <h2 class="fw-bold display-5" style="color: var(--primary-color);">Explore Learning Paths</h2>
+                    <p class="text-secondary fs-5">Tailored programs for every skill level.</p>
+                </div>
+                <div class="row g-4 justify-content-center">
+                    <!-- Path 1 -->
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                        <div
+                            class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden text-center h-100 transition-hover">
+                            <div class="position-relative">
+                                <img src="assets/img/home1_beginner.png" class="card-img-top w-100"
+                                    style="height: 250px; object-fit: cover;" alt="Beginner Projects Box">
+                                <div class="position-absolute top-100 start-50 translate-middle">
+                                    <span class="badge bg-success rounded-pill px-4 py-2 fs-6 shadow">Start Here</span>
+                                </div>
+                            </div>
+                            <div class="card-body p-4 pt-5 d-flex flex-column">
+                                <h4 class="fw-bold mb-3">Foundations</h4>
+                                <p class="text-secondary mb-4 flex-grow-1">Safety, hand tools, material selection, and
+                                    your first simple projects like cutting boards and boxes.</p>
+                                <a href="services.html" class="btn btn-outline-primary w-100 mt-auto rounded-3">Explore
+                                    Path</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Path 2 -->
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                        <div
+                            class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden text-center h-100 transition-hover p-0 border border-2 border-primary">
+                            <div class="position-relative">
+                                <img src="assets/img/home1_intermediate.png" class="card-img-top w-100"
+                                    style="height: 250px; object-fit: cover;" alt="Intermediate Furniture Table">
+                                <div class="position-absolute top-100 start-50 translate-middle">
+                                    <span class="badge bg-primary text-white rounded-pill px-4 py-2 fs-6 shadow">Most
+                                        Popular</span>
+                                </div>
+                            </div>
+                            <div class="card-body p-4 pt-5 d-flex flex-column">
+                                <h4 class="fw-bold mb-3">Intermediate Joinery</h4>
+                                <p class="text-secondary mb-4 flex-grow-1">Power tools, complex cuts, dovetails, mortise
+                                    & tenon, and medium-sized furniture making.</p>
+                                <a href="services.html"
+                                    class="btn btn-primary btn-primary-custom w-100 mt-auto rounded-3">Explore Path</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Path 3 -->
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                        <div
+                            class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden text-center h-100 transition-hover">
+                            <div class="position-relative">
+                                <img src="assets/img/home1_advanced.png" class="card-img-top w-100"
+                                    style="height: 250px; object-fit: cover;" alt="Advanced Wood Sculpture">
+                                <div class="position-absolute top-100 start-50 translate-middle">
+                                    <span
+                                        class="badge bg-dark rounded-pill px-4 py-2 fs-6 shadow text-white">Advanced</span>
+                                </div>
+                            </div>
+                            <div class="card-body p-4 pt-5 d-flex flex-column">
+                                <h4 class="fw-bold mb-3">Masterclass</h4>
+                                <p class="text-secondary mb-4 flex-grow-1">Fine detailing, veneering, finishing
+                                    techniques, and advanced custom furniture design.</p>
+                                <a href="services.html" class="btn btn-outline-primary w-100 mt-auto rounded-3">Explore
+                                    Path</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Block -->
+        <section class="py-0 my-5">
+            <div class="container">
+                <div class="row align-items-stretch bg-white rounded-5 shadow-lg overflow-hidden border border-light"
+                    data-aos="zoom-in">
+                    <div class="col-lg-6 p-0 d-none d-lg-block">
+                        <img src="assets/img/home1_cta.png" alt="Woodworking Mentorship Session"
+                            class="img-fluid w-100 h-100 object-fit-cover">
+                    </div>
+                    <div class="col-lg-6 p-5 p-lg-5 d-flex flex-column justify-content-center">
+                        <h2 class="display-5 fw-bold mb-4" style="color: var(--primary-color);">Ready to Get Your Hands
+                            Dirty?</h2>
+                        <p class="fs-5 text-secondary mb-5">Book a free tour of our facility and chat with our
+                            instructors to see if WoodCraft is the right fit for your creative journey.</p>
+                        <form class="d-flex flex-column flex-sm-row gap-3 w-100">
+                            <input type="email" class="form-control form-control-lg bg-light border-0"
+                                placeholder="Enter your email address" required>
+                            <button class="btn btn-primary btn-primary-custom px-5 py-3 fw-bold shadow-sm text-nowrap"
+                                type="submit">Book a Tour</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="custom-footer">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Column 1: Brand & Social -->
+                <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+                    <a href="index.html" class="d-flex align-items-center gap-2 text-decoration-none mb-4">
+                        <i class="bi bi-tools fs-2" style="color: var(--primary-color);"></i>
+                        <span class="fs-3 fw-bold" style="color: var(--primary-color);">WoodCraft</span>
+                    </a>
+                    <p class="mb-4">Cultivating master craftsmen since 2005. Join us and shape your future with wood in
+                        a supportive environment.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="fs-5"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="fs-5"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="fs-5"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Company Links -->
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5 class="fw-bold mb-4" style="color: var(--primary-color);">Company</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                        <li><a href="index.html">About Us</a></li>
+                        <li><a href="courses.html">Our Courses</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="gallery.html">Student Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Support Links -->
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5 class="fw-bold mb-4" style="color: var(--primary-color);">Support</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Student Portal</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Newsletter -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="fw-bold mb-4" style="color: var(--primary-color);">Newsletter</h5>
+                    <p class="mb-4">Subscribe to our newsletter for the latest tips, tricks, and course announcements.
+                    </p>
+                    <form class="d-flex gap-2 mb-3">
+                        <input type="email" class="form-control form-control-lg border-0 shadow-sm"
+                            placeholder="Your email address" required aria-label="Email address">
+                        <button class="btn btn-primary btn-primary-custom px-4" type="submit">Subscribe</button>
+                    </form>
+                    <small class="opacity-75">* We never span. Unsubscribe at any time.</small>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom text-center">
+                <p class="mb-0">© 2026 WoodCraft School. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom Script -->
+    <script src="assets/js/main.js"></script>
+
+    <!-- Initialize AOS -->
+    <script>
+        AOS.init({
+            once: true,
+            offset: 50
+        });
+    </script>
+</body>
+
+</html>

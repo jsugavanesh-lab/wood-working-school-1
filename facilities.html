@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facilities | WoodCraft</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <i class="bi bi-tools fs-3"></i>
+                <span>WoodCraft</span>
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Links & Actions -->
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header bg-light">
+                    <h5 class="offcanvas-title d-flex align-items-center gap-2" id="offcanvasNavbarLabel">
+                        <i class="bi bi-tools text-primary"></i> WoodCraft
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body align-items-center">
+                    <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link " href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="home1.html">Home 1</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="services.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="courses.html">Courses</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active fw-bold text-primary" aria-current="page"
+                                href="facilities.html">Facilities</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="gallery.html">Gallery</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle " href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                More
+                            </a>
+                            <ul class="dropdown-menu border-0 shadow-sm" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item " href="events.html">Events & Batches</a></li>
+                                <li><a class="dropdown-item " href="admissions.html">Admissions</a></li>
+                                <li><a class="dropdown-item " href="dashboard.html">Dashboard</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item " href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <!-- Right Actions -->
+                    <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-3 mt-3 mt-lg-0">
+                        <button class="btn btn-link text-secondary p-0 fs-5" id="themeToggleBtn"
+                            aria-label="Toggle Theme">
+                            <i class="bi bi-moon-fill" id="themeIcon"></i>
+                        </button>
+                        <a href="login.html" class="btn btn-primary btn-primary-custom px-4 w-100 w-lg-auto">Login</a>
+                        <a href="signup.html" class="btn btn-primary btn-primary-custom px-4 w-100 w-lg-auto">Signup</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <section class="py-5 bg-dark text-white position-relative"
+            style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('assets/img/facilities_hero.png') center/cover no-repeat;">
+            <div class="container text-center py-5 position-relative z-1" data-aos="zoom-in">
+                <h1 class="display-3 fw-bold text-white mb-3">Our Workshop</h1>
+                <p class="lead text-light fs-4 mx-auto max-w-75">Explore our state-of-the-art facilities designed to
+                    inspire creativity and ensure safety.</p>
+            </div>
+        </section>
+
+        <!-- 1. Equipment & Machinery Section -->
+        <section class="py-5">
+            <div class="container my-4">
+                <div class="row align-items-center mb-5">
+                    <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                        <h2 class="fw-bold mb-4 display-5" style="color: var(--primary-color);">Machines List</h2>
+                        <p class="fs-5 text-secondary mb-4">Our workshop is fully equipped with industrial-grade
+                            machinery from top brands, meticulously maintained for precision and safety.</p>
+                        <ul class="list-unstyled">
+                            <li class="d-flex align-items-center mb-3 fs-5 border-bottom pb-2">
+                                <i class="bi bi-gear-fill text-primary me-3"></i> <strong>Table Saws</strong> (SawStop
+                                Professional Series)
+                            </li>
+                            <li class="d-flex align-items-center mb-3 fs-5 border-bottom pb-2">
+                                <i class="bi bi-gear-fill text-primary me-3"></i> <strong>Bandsaws</strong> (14" and 18"
+                                Laguna Tools)
+                            </li>
+                            <li class="d-flex align-items-center mb-3 fs-5 border-bottom pb-2">
+                                <i class="bi bi-gear-fill text-primary me-3"></i> <strong>Planers & Jointers</strong>
+                                (Helical Head Cutters)
+                            </li>
+                            <li class="d-flex align-items-center mb-3 fs-5 border-bottom pb-2">
+                                <i class="bi bi-gear-fill text-primary me-3"></i> <strong>Router Tables</strong>
+                                (Precision Lifts & Fences)
+                            </li>
+                            <li class="d-flex align-items-center mb-3 fs-5 border-bottom pb-2">
+                                <i class="bi bi-gear-fill text-primary me-3"></i> <strong>Lathes</strong> (Variable
+                                Speed Woodturning)
+                            </li>
+                            <li class="d-flex align-items-center fs-5 border-bottom pb-2">
+                                <i class="bi bi-gear-fill text-primary me-3"></i> <strong>CNC Router</strong> (For
+                                Advanced Prototyping)
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <img src="assets/img/home1_machinery.png" alt="Table Saw"
+                                    class="img-fluid rounded-4 shadow-sm h-100 object-fit-cover"
+                                    style="min-height: 250px;">
+                            </div>
+                            <div class="col-6">
+                                <img src="assets/img/course_hand_tools.png" alt="Planer"
+                                    class="img-fluid rounded-4 shadow-sm h-100 object-fit-cover"
+                                    style="min-height: 250px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Tool Library Section (Full Width Alternate Background) -->
+        <section class="py-5 bg-light">
+            <div class="container my-4">
+                <div class="row align-items-center flex-lg-row-reverse mb-5">
+                    <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-left">
+                        <h2 class="fw-bold mb-4 display-5" style="color: var(--primary-color);">Tool Library</h2>
+                        <p class="fs-5 text-secondary mb-4">We proudly maintain one of the most comprehensive hand tool
+                            libraries in the region, featuring both modern precision tools and beautifully restored
+                            vintage classics.</p>
+                        <p class="fs-5 text-secondary mb-4">You don't need to bring anything; our wall ranges are
+                            extensively stocked with premium chisels, hand planes, measuring tools, clamps, and Japanese
+                            pull saws.</p>
+                        <a href="signup.html"
+                            class="btn btn-primary btn-primary-custom px-5 py-2 fw-bold shadow-sm">Reserve Your
+                            Bench</a>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-right">
+                        <div class="position-relative">
+                            <img src="assets/img/cabinet-making.png"
+                                class="img-fluid rounded-4 shadow-lg w-100 object-fit-cover" style="height: 450px;"
+                                alt="Tool Wall">
+                            <!-- Floating Badge overlay -->
+                            <div
+                                class="position-absolute bottom-0 start-0 bg-white p-3 m-4 rounded-4 shadow-lg border border-primary border-2">
+                                <h4 class="fw-bold mb-0 text-primary">1,000+</h4>
+                                <small class="text-secondary fw-bold text-uppercase">Tools Available</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Practice Area Sections -->
+        <section class="py-5">
+            <div class="container my-4">
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <span class="badge bg-primary mb-3 fs-6 px-3 py-2 rounded-pill">Assembly & Creation</span>
+                    <h2 class="fw-bold display-5" style="color: var(--primary-color);">Practice Areas</h2>
+                    <p class="text-secondary fs-5 max-w-75 mx-auto">Spacious, brightly lit workbenches designed to give
+                        you the perfect environment to assemble, glue up, and refine your work.</p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Area 1 -->
+                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                        <div
+                            class="card bg-dark text-white border-0 shadow-sm rounded-4 overflow-hidden h-100 transition-hover">
+                            <img src="assets/img/facilities_benches.png"
+                                class="card-img opacity-50 h-100 object-fit-cover" alt="Individual Benches"
+                                style="min-height: 350px;">
+                            <div class="card-img-overlay d-flex flex-column justify-content-end p-5 bg-gradient-dark">
+                                <h3 class="card-title fw-bold">Individual Benches</h3>
+                                <p class="card-text fs-5">Heavy-duty European-style workbenches equipped with front and
+                                    tail vises for secure work holding.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Area 2 -->
+                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                        <div
+                            class="card bg-dark text-white border-0 shadow-sm rounded-4 overflow-hidden h-100 transition-hover">
+                            <img src="assets/img/facilities_assembly.png"
+                                class="card-img opacity-50 h-100 object-fit-cover" alt="Large Assembly Tables"
+                                style="min-height: 350px;">
+                            <div class="card-img-overlay d-flex flex-column justify-content-end p-5 bg-gradient-dark">
+                                <h3 class="card-title fw-bold">Large Assembly Tables</h3>
+                                <p class="card-text fs-5">Massive flat surfaces perfect for complicated glue-ups, veneer
+                                    work, and large-scale furniture framing.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Safety Measures / Banner CTA -->
+        <section class="py-5"
+            style="background-color: var(--tertiary-color); border-top: 5px solid var(--primary-color);">
+            <div class="container my-4">
+                <div class="row align-items-center">
+                    <div class="col-lg-7 mb-4 mb-lg-0" data-aos="fade-right">
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="me-3 shadow rounded-circle"
+                                style="width: 80px; height: 80px; overflow: hidden; border: 3px solid var(--primary-color);">
+                                <img src="assets/img/facilities_safety_img.jpg" alt="Safety Measures"
+                                    class="w-100 h-100 object-fit-cover">
+                            </div>
+                            <h2 class="fw-bold mb-0 display-5" style="color: var(--primary-color);">Safety Measures</h2>
+                        </div>
+                        <p class="fs-5 text-secondary lh-lg mb-4">
+                            Your well-being is our absolute top priority. Our facility exceeds all state safety
+                            regulations and features comprehensive dust collection to keep the air pure.
+                        </p>
+                        <div class="row g-3">
+                            <div class="col-sm-6">
+                                <div class="bg-white p-3 rounded-3 shadow-sm d-flex align-items-center">
+                                    <i class="bi bi-wind text-primary fs-3 me-3"></i>
+                                    <span class="fw-bold">Central Dust Extraction</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="bg-white p-3 rounded-3 shadow-sm d-flex align-items-center">
+                                    <i class="bi bi-mask text-primary fs-3 me-3"></i>
+                                    <span class="fw-bold">Free PPE Provided</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="bg-white p-3 rounded-3 shadow-sm d-flex align-items-center">
+                                    <i class="bi bi-hospital text-primary fs-3 me-3"></i>
+                                    <span class="fw-bold">First-Aid Stations</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="bg-white p-3 rounded-3 shadow-sm d-flex align-items-center">
+                                    <i class="bi bi-person-badge text-primary fs-3 me-3"></i>
+                                    <span class="fw-bold">certified Instructors On-Site</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 offset-lg-1" data-aos="fade-left">
+                        <img src="assets/img/finishing.png" class="img-fluid rounded-4 shadow-lg w-100 object-fit-cover"
+                            style="height: 400px;" alt="Safety Gear">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="custom-footer mt-auto">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Column 1: Brand & Social -->
+                <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+                    <a href="index.html" class="d-flex align-items-center gap-2 text-decoration-none mb-4">
+                        <i class="bi bi-tools fs-2" style="color: var(--primary-color);"></i>
+                        <span class="fs-3 fw-bold" style="color: var(--primary-color);">WoodCraft</span>
+                    </a>
+                    <p class="mb-4">Cultivating master craftsmen since 2005. Join us and shape your future with wood in
+                        a supportive environment.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="fs-5"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="fs-5"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="fs-5"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Company Links -->
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5 class="fw-bold mb-4" style="color: var(--primary-color);">Company</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                        <li><a href="index.html">About Us</a></li>
+                        <li><a href="courses.html">Our Courses</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="gallery.html">Student Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Support Links -->
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5 class="fw-bold mb-4" style="color: var(--primary-color);">Support</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Student Portal</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Newsletter -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="fw-bold mb-4" style="color: var(--primary-color);">Newsletter</h5>
+                    <p class="mb-4">Subscribe to our newsletter for the latest tips, tricks, and course announcements.
+                    </p>
+                    <form class="d-flex gap-2 mb-3">
+                        <input type="email" class="form-control form-control-lg border-0 shadow-sm"
+                            placeholder="Your email address" required aria-label="Email address">
+                        <button class="btn btn-primary btn-primary-custom px-4" type="submit">Subscribe</button>
+                    </form>
+                    <small class="opacity-75">* We never span. Unsubscribe at any time.</small>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom text-center">
+                <p class="mb-0">© 2026 WoodCraft School. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom Script -->
+    <script src="assets/js/main.js"></script>
+
+    <!-- Initialize AOS -->
+    <script>
+        AOS.init({
+            once: true,
+            offset: 50
+        });
+    </script>
+</body>
+
+</html>
